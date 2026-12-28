@@ -154,7 +154,7 @@ _This course is a sibling version of the original ["How to CAD Almost Anything"]
 * Asynchronous: https://www.youtube.com/watch?v=r_iobVvWF1o.
 * In-person: https://www.youtube.com/watch?v=zBsY3xrYuQs.
 
-**Session Slides and File Parts:** Available at the [Session 3](https://github.com/andyeske/How-to-CAD-Siemens-NX/tree/main/Session%20Files/Session%203) folder. The pagoda file is very heavy, so it is instead available [here](https://mitprod-my.sharepoint.com/:u:/g/personal/andyeske_mit_edu/EZVmS16mcnxKj-xJz3ybGX4BNpn3gLuoPA0vhjzA3FP_SQ?e=IPVVdh).
+**Session Slides and File Parts:** Available at the [Session 3](https://github.com/andyeske/How-to-CAD-Siemens-NX/tree/main/Session%20Files/Session%203) folder. The pagoda file is very heavy, so it is instead available [here](https://drive.google.com/file/d/1Co-c_DeU7wmlOFRSnkXqPCezUxEFQ10r/view?usp=sharing).
 
 <p align="left">
 <img src="https://github.com/andyeske/How-to-CAD-Siemens-NX/blob/main/Session%20Files/Session%203/Fidget.png" width="500"> 
